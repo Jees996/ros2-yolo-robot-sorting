@@ -1,0 +1,119 @@
+{
+  "meta": {
+    "generated_at": "2026-04-17T17:47:52",
+    "source_samples_config": "/home/lee/Desktop/Workspace/ros-yolo-sorting-system/eye_in_hand/generated/handeye_samples.json",
+    "raw_record_count": 34,
+    "kept_record_count": 34,
+    "rmse_threshold_px": 0.2,
+    "parent_frame": "base",
+    "child_frame": "camera",
+    "units": {
+      "translation": "m",
+      "robot_pose_position": "m",
+      "robot_pose_angles": "rad",
+      "camera_tvec": "mm (input) -> m (solve)"
+    }
+  },
+  "best": {
+    "method": "DANIILIDIS",
+    "pose_source": "tcp_pose",
+    "rot_repr": "rpy_xyz",
+    "pose_direction": "base_T_gripper",
+    "num_used": 27,
+    "num_removed": 7
+  },
+  "T_cam2gripper": {
+    "matrix_4x4": [
+      [
+        -0.006606032670821049,
+        0.9999648821707128,
+        0.00515701053565986,
+        -0.12942613352639812
+      ],
+      [
+        -0.9937840718926134,
+        -0.007138142669080083,
+        0.11109574866651281,
+        -0.022817883044276222
+      ],
+      [
+        0.11112865870192606,
+        -0.004391052783640888,
+        0.9937963271569089,
+        -0.17849859012184893
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "translation_m": [
+      -0.12942613352639812,
+      -0.022817883044276222,
+      -0.17849859012184893
+    ],
+    "quaternion_xyzw": [
+      -0.04103590757297211,
+      -0.03765488960557433,
+      -0.7084385122395611,
+      0.7035716295831235
+    ],
+    "euler_xyz_deg": [
+      -0.25315766221420616,
+      -6.38038187658884,
+      -90.3808596125514
+    ]
+  },
+  "validation": {
+    "position_consistency_mm": {
+      "mean": 1.2623245460305232,
+      "std": 0.7178670698049625,
+      "max": 3.195934772965587
+    },
+    "rotation_consistency_deg": {
+      "mean": 0.16552930915956116,
+      "std": 0.09303663113176681,
+      "max": 0.3774670865927769
+    },
+    "used_record_indices_in_kept_list": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      17,
+      18,
+      19,
+      20,
+      21,
+      24,
+      25,
+      28,
+      29,
+      30,
+      31,
+      33
+    ],
+    "removed_record_indices_in_source_file": [
+      27,
+      22,
+      16,
+      15,
+      23,
+      26,
+      32
+    ]
+  }
+}

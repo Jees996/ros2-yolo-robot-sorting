@@ -1,0 +1,186 @@
+action-msgs==1.2.2
+action-tutorials-interfaces==0.20.9
+action-tutorials-py==0.20.9
+actionlib-msgs==4.9.1
+ament-cmake-test==1.3.14
+ament-copyright==0.12.15
+ament-cppcheck==0.12.15
+ament-cpplint==0.12.15
+ament-flake8==0.12.15
+ament-index-python==1.4.1
+ament-lint==0.12.15
+ament-lint-cmake==0.12.15
+ament-package==0.14.2
+ament-pep257==0.12.15
+ament-uncrustify==0.12.15
+ament-xmllint==0.12.15
+angles==1.15.0
+brotlicffi @ file:///home/task_176496125431831/conda-bld/brotlicffi_1764961387175/work
+builtin-interfaces==1.2.2
+certifi @ file:///home/task_176765898807400/croot/certifi_1767659142395/work/certifi
+cffi @ file:///home/task_176183215827778/conda-bld/cffi_1761832774246/work
+charset-normalizer @ file:///home/task_176174482135433/conda-bld/charset-normalizer_1761744871447/work
+composition-interfaces==1.2.2
+contourpy @ file:///croot/contourpy_1732540045555/work
+cv-bridge==3.2.1
+cycler @ file:///home/task_176606789361081/croot/cycler_1766067914492/work
+demo-nodes-py==0.20.9
+diagnostic-msgs==4.9.1
+domain-coordinator==0.10.0
+example-interfaces==0.9.3
+examples-rclpy-executors==0.15.5
+examples-rclpy-minimal-action-client==0.15.5
+examples-rclpy-minimal-action-server==0.15.5
+examples-rclpy-minimal-client==0.15.5
+examples-rclpy-minimal-publisher==0.15.5
+examples-rclpy-minimal-service==0.15.5
+examples-rclpy-minimal-subscriber==0.15.5
+exceptiongroup==1.3.1
+filelock @ file:///home/task_176943957887863/croot/filelock_1769440496799/work
+fonttools @ file:///home/task_177425656495804/croot/fonttools_1774256604770/work
+fsspec @ file:///home/task_177399629933078/croot/fsspec_1773996352676/work
+geometry-msgs==4.9.1
+gmpy2 @ file:///home/task_176474799466805/conda-bld/gmpy2_1764748040727/work
+idna @ file:///home/task_176191177045451/conda-bld/idna_1761911980742/work
+image-geometry==3.2.1
+iniconfig==2.3.0
+interactive-markers==2.3.2
+Jinja2 @ file:///croot/jinja2_1741710844255/work
+kiwisolver @ file:///home/task_176415926973141/conda-bld/kiwisolver_1764159298569/work
+laser-geometry==2.4.1
+launch==1.0.14
+launch-ros==0.19.13
+launch-testing==1.0.14
+launch-testing-ros==0.19.13
+launch-xml==1.0.14
+launch-yaml==1.0.14
+lifecycle-msgs==1.2.2
+logging-demo==0.20.9
+map-msgs==2.1.0
+MarkupSafe @ file:///croot/markupsafe_1738584038848/work
+matplotlib==3.10.8
+MechEyeAPI==2.5.4
+message-filters==4.3.15
+mkl-service==2.5.2
+mkl_fft @ file:///home/task_176159252575002/conda-bld/mkl_fft_1761592901585/work
+mkl_random @ file:///home/task_176159293813909/conda-bld/mkl_random_1761592952512/work
+mpmath @ file:///croot/mpmath_1690848262763/work
+nav-msgs==4.9.1
+networkx @ file:///croot/networkx_1737039604450/work
+numpy @ file:///croot/numpy_and_numpy_base_1755590845055/work/dist/numpy-1.26.4-cp310-cp310-linux_x86_64.whl#sha256=3882a2b59005d59b899f35d3c83d1ce9c845ed2d6f1febec940af2f9dab1134d
+opencv-python==4.13.0
+opencv-python-headless==4.13.0
+optree @ file:///home/task_176544501624342/conda-bld/optree_1765445036146/work
+osrf-pycommon==2.1.6
+packaging==26.0
+pcl-msgs==1.0.0
+pendulum-msgs==0.20.9
+pillow @ file:///home/task_177247536673546/croot/pillow_1772475408094/work
+pluggy==1.6.0
+polars @ file:///home/task_177382847677633/croot/polars-split_1773828855325/work
+polars-runtime-32 @ file:///home/task_177382847677633/croot/polars-split_1773828855325/work/polars-runtime-32
+psutil @ file:///home/task_176189642285093/conda-bld/psutil_1761896463775/work
+pycparser @ file:///home/task_177495969016250/croot/pycparser_1774959730411/work
+Pygments==2.20.0
+pyparsing @ file:///home/task_176397361890982/conda-bld/pyparsing_1763973787669/work
+PySocks @ file:///home/task_176175228103966/conda-bld/pysocks_1761753009555/work
+pytest==9.0.3
+python-dateutil @ file:///croot/python-dateutil_1716495738603/work
+python-qt-binding==1.1.3
+PyYAML @ file:///home/task_176346546342115/conda-bld/pyyaml_1763465494987/work
+qt-dotgraph==2.2.4
+qt-gui==2.2.4
+qt-gui-cpp==2.2.4
+qt-gui-py-common==2.2.4
+quality-of-service-demo-py==0.20.9
+rcl-interfaces==1.2.2
+rclpy==3.3.21
+rcutils==5.1.8
+requests @ file:///home/task_177506598436692/croot/requests_1775066074113/work
+resource-retriever==3.1.3
+rmw-dds-common==1.6.0
+ros2action==0.18.18
+ros2bag==0.15.16
+ros2cli==0.18.18
+ros2component==0.18.18
+ros2doctor==0.18.18
+ros2interface==0.18.18
+ros2launch==0.19.13
+ros2lifecycle==0.18.18
+ros2multicast==0.18.18
+ros2node==0.18.18
+ros2param==0.18.18
+ros2pkg==0.18.18
+ros2plugin==5.1.3
+ros2run==0.18.18
+ros2service==0.18.18
+ros2topic==0.18.18
+rosbag2-interfaces==0.15.16
+rosbag2-py==0.15.16
+rosgraph-msgs==1.2.2
+rosidl-adapter==3.1.8
+rosidl-cli==3.1.8
+rosidl-cmake==3.1.8
+rosidl-generator-c==3.1.8
+rosidl-generator-cpp==3.1.8
+rosidl-generator-py==0.14.6
+rosidl-generator-rs==0.4.11
+rosidl-parser==3.1.8
+rosidl-runtime-py==0.9.3
+rosidl-typesupport-c==2.0.2
+rosidl-typesupport-cpp==2.0.2
+rosidl-typesupport-fastrtps-c==2.2.4
+rosidl-typesupport-fastrtps-cpp==2.2.4
+rosidl-typesupport-introspection-c==3.1.8
+rosidl-typesupport-introspection-cpp==3.1.8
+rpyutils==0.2.2
+rqt-action==2.0.1
+rqt-bag==1.1.6
+rqt-bag-plugins==1.1.6
+rqt-console==2.0.3
+rqt-graph==1.3.2
+rqt-gui==1.1.9
+rqt-gui-py==1.1.9
+rqt-msg==1.2.0
+rqt-plot==1.1.5
+rqt-publisher==1.5.0
+rqt-py-common==1.1.9
+rqt-py-console==1.0.2
+rqt-reconfigure==1.1.4
+rqt-service-caller==1.0.5
+rqt-shell==1.0.2
+rqt-srv==1.0.3
+rqt-topic==1.5.1
+scipy @ file:///home/task_175922117955695/conda-bld/scipy_1759221925481/work/dist/scipy-1.15.3-cp310-cp310-linux_x86_64.whl#sha256=3e3aede3ac8e5825c2bfd3c3c70b0a467e1895afeed7002cea1edf0156b79fdb
+sensor-msgs==4.9.1
+sensor-msgs-py==4.9.1
+shape-msgs==4.9.1
+six @ file:///croot/six_1744271502820/work
+sros2==0.10.9
+statistics-msgs==1.2.2
+std-msgs==4.9.1
+std-srvs==4.9.1
+stereo-msgs==4.9.1
+sympy @ file:///home/task_176476278707978/conda-bld/sympy_1764762918518/work
+teleop-twist-keyboard==2.4.1
+tf2-geometry-msgs==0.25.20
+tf2-kdl==0.25.20
+tf2-msgs==0.25.20
+tf2-py==0.25.20
+tf2-ros-py==0.25.20
+tf2-sensor-msgs==0.25.20
+tf2-tools==0.25.20
+tomli==2.4.1
+topic-monitor==0.20.9
+torch @ file:///home/task_177486203724217/croot/libtorch_1774862078592/work
+torchvision @ file:///home/task_177548122032677/croot/torchvision_1775481254778/work
+trajectory-msgs==4.9.1
+triton @ file:///home/task_177334648259811/croot/triton_1773346552292/work
+turtlesim==1.4.3
+typing_extensions @ file:///croot/typing_extensions_1756280817316/work
+ultralytics @ file:///home/task_177506621435064/croot/ultralytics_1775067028559/work
+ultralytics-thop @ file:///home/task_177261747069065/croot/ultralytics-thop_1772617499134/work
+unique-identifier-msgs==2.2.1
+urllib3 @ file:///home/task_176781015826610/croot/urllib3_1767810263778/work
+visualization-msgs==4.9.1
+Xian-Vision-Link==0.0.0

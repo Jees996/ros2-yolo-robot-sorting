@@ -1,0 +1,1054 @@
+========================================================================
+session_started_at: 20260415_234523
+record_count: 42
+========================================================================
+
+[record 1]
+sample_index: 1
+timestamp: 2026-04-15T23:45:23.142
+camera:
+  image_size: 1280 x 1024
+  blob_count: 22
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.09759638458490372
+  rvec: [0.065224, 0.123189, 2.413909]
+  tvec: [-11.867783, 38.144125, 700.198956]
+robot:
+  timestamp: 2026-04-15T23:45:23.140
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.277641, -0.199668, 0.362900, -3.118508, 0.074823, 1.165521]
+  tool_pose: [0.290311, -0.184773, 0.612134, -3.118508, 0.074823, 1.165521]
+  target_tcp_pose: [0.277635, -0.199664, 0.362906, -3.118508, 0.074813, 1.165526]
+  joint_positions: [0.082133, 0.697665, 2.144145, -0.184621, 1.516129, 0.488999]
+[end record 1]
+
+[record 2]
+sample_index: 2
+timestamp: 2026-04-15T23:45:50.891
+camera:
+  image_size: 1280 x 1024
+  blob_count: 22
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.08907674998044968
+  rvec: [0.066995, 0.124497, 2.413502]
+  tvec: [58.773350, 7.831177, 693.514820]
+robot:
+  timestamp: 2026-04-15T23:45:50.889
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.339347, -0.199663, 0.360852, -3.118514, 0.074823, 1.165520]
+  tool_pose: [0.352015, -0.184768, 0.610086, -3.118514, 0.074823, 1.165520]
+  target_tcp_pose: [0.296753, -0.199667, 0.362251, -3.118515, 0.074822, 1.165519]
+  joint_positions: [0.067436, 0.581260, 2.106578, -0.104962, 1.515428, 0.474353]
+[end record 2]
+
+[record 3]
+sample_index: 3
+timestamp: 2026-04-15T23:45:59.331
+camera:
+  image_size: 1280 x 1024
+  blob_count: 22
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.09686121344566345
+  rvec: [0.066715, 0.127637, 2.413615]
+  tvec: [34.372369, -50.801217, 700.993169]
+robot:
+  timestamp: 2026-04-15T23:45:59.329
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.339351, -0.147684, 0.361174, -3.118513, 0.074827, 1.165521]
+  tool_pose: [0.352019, -0.132788, 0.610408, -3.118513, 0.074827, 1.165521]
+  target_tcp_pose: [0.339350, -0.163049, 0.361077, -3.118515, 0.074825, 1.165521]
+  joint_positions: [0.221930, 0.623668, 2.121101, -0.140825, 1.524454, 0.628719]
+[end record 3]
+
+[record 4]
+sample_index: 4
+timestamp: 2026-04-15T23:46:12.640
+camera:
+  image_size: 1280 x 1024
+  blob_count: 22
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.11995389312505722
+  rvec: [0.067404, 0.118439, 2.413821]
+  tvec: [88.604374, 78.899425, 684.809883]
+robot:
+  timestamp: 2026-04-15T23:46:12.637
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.339342, -0.262547, 0.360485, -3.118516, 0.074825, 1.165523]
+  tool_pose: [0.352010, -0.247651, 0.609719, -3.118516, 0.074825, 1.165523]
+  target_tcp_pose: [0.339352, -0.147683, 0.361178, -3.118516, 0.074824, 1.165521]
+  joint_positions: [-0.105868, 0.516898, 2.080890, -0.055796, 1.506909, 0.301014]
+[end record 4]
+
+[record 5]
+sample_index: 5
+timestamp: 2026-04-15T23:46:22.692
+camera:
+  image_size: 1280 x 1024
+  blob_count: 23
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.10249801725149155
+  rvec: [0.065974, 0.120557, 2.413960]
+  tvec: [7.949377, 88.512172, 694.251475]
+robot:
+  timestamp: 2026-04-15T23:46:22.690
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.276510, -0.243938, 0.362647, -3.118523, 0.074825, 1.165526]
+  tool_pose: [0.289176, -0.229042, 0.611881, -3.118523, 0.074825, 1.165526]
+  target_tcp_pose: [0.276506, -0.262553, 0.362525, -3.118517, 0.074826, 1.165523]
+  joint_positions: [-0.068013, 0.645485, 2.129162, -0.138518, 1.508502, 0.338845]
+[end record 5]
+
+[record 6]
+sample_index: 6
+timestamp: 2026-04-15T23:46:42.066
+camera:
+  image_size: 1280 x 1024
+  blob_count: 22
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.09080179780721664
+  rvec: [0.102018, 0.091898, 2.792125]
+  tvec: [49.438256, 78.900062, 689.263917]
+robot:
+  timestamp: 2026-04-15T23:46:42.064
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.276515, -0.243943, 0.362636, -3.118156, 0.062665, 1.544801]
+  tool_pose: [0.282778, -0.228449, 0.612077, -3.118156, 0.062665, 1.544801]
+  target_tcp_pose: [0.276514, -0.243943, 0.362636, -3.118088, 0.072468, 1.240378]
+  joint_positions: [-0.067260, 0.663437, 2.139157, -0.120743, 1.507882, -0.040590]
+[end record 6]
+
+[record 7]
+sample_index: 7
+timestamp: 2026-04-15T23:47:00.213
+camera:
+  image_size: 1280 x 1024
+  blob_count: 22
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.21112672984600067
+  rvec: [0.296873, 0.266269, 2.764139]
+  tvec: [151.449923, 74.248513, 680.566411]
+robot:
+  timestamp: 2026-04-15T23:47:00.209
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.301375, -0.205578, 0.362041, 3.005283, 0.152348, 1.522270]
+  tool_pose: [0.269266, -0.166386, 0.606853, 3.005283, 0.152348, 1.522270]
+  target_tcp_pose: [0.301371, -0.243943, 0.361803, 3.005287, 0.152351, 1.522270]
+  joint_positions: [0.226445, 0.826484, 2.213373, -0.097045, 1.388796, 0.256048]
+[end record 7]
+
+[record 8]
+sample_index: 8
+timestamp: 2026-04-15T23:47:16.656
+camera:
+  image_size: 1280 x 1024
+  blob_count: 22
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.0930117815732956
+  rvec: [0.163067, 0.268872, 2.881545]
+  tvec: [118.786529, 90.192970, 692.855147]
+robot:
+  timestamp: 2026-04-15T23:47:16.653
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.301374, -0.205581, 0.362031, 3.113821, 0.175179, 1.636945]
+  tool_pose: [0.291569, -0.162581, 0.608110, 3.113821, 0.175179, 1.636945]
+  target_tcp_pose: [0.301373, -0.205581, 0.362031, 3.006206, 0.181162, 1.617223]
+  joint_positions: [0.218876, 0.758690, 2.179750, -0.153520, 1.394038, 0.150019]
+[end record 8]
+
+[record 9]
+sample_index: 9
+timestamp: 2026-04-15T23:47:49.902
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.07352320849895477
+  rvec: [0.163933, 0.268284, 2.881584]
+  tvec: [145.302490, 118.738828, 849.017352]
+robot:
+  timestamp: 2026-04-15T23:47:49.900
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.305548, -0.206368, 0.490458, 3.113805, 0.175188, 1.636946]
+  tool_pose: [0.295738, -0.163366, 0.736537, 3.113805, 0.175188, 1.636946]
+  target_tcp_pose: [0.297374, -0.204836, 0.234724, 3.113809, 0.175188, 1.636947]
+  joint_positions: [0.212830, 0.697212, 1.943442, -0.327196, 1.394020, 0.143555]
+[end record 9]
+
+[record 10]
+sample_index: 10
+timestamp: 2026-04-15T23:47:59.818
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.06806866079568863
+  rvec: [0.218483, 0.250526, 3.123741]
+  tvec: [181.540763, 132.650980, 839.663408]
+robot:
+  timestamp: 2026-04-15T23:47:59.815
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.305547, -0.206369, 0.490458, 3.110872, 0.167829, 1.881649]
+  tool_pose: [0.285469, -0.168978, 0.736829, 3.110872, 0.167829, 1.881649]
+  target_tcp_pose: [0.305547, -0.206368, 0.490458, 3.113804, 0.175188, 1.636945]
+  joint_positions: [0.192568, 0.718828, 1.957026, -0.286395, 1.408514, -0.125565]
+[end record 10]
+
+[record 11]
+sample_index: 11
+timestamp: 2026-04-15T23:48:05.048
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.06635414808988571
+  rvec: [0.216038, 0.253511, 3.123833]
+  tvec: [195.142915, 94.603196, 844.976243]
+robot:
+  timestamp: 2026-04-15T23:48:05.045
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.305550, -0.173004, 0.490666, 3.110871, 0.167828, 1.881649]
+  tool_pose: [0.285472, -0.135613, 0.737037, 3.110871, 0.167828, 1.881649]
+  target_tcp_pose: [0.305547, -0.206369, 0.490459, 3.110873, 0.167829, 1.881649]
+  joint_positions: [0.331396, 0.747887, 1.959195, -0.336499, 1.402987, 0.015074]
+[end record 11]
+
+[record 12]
+sample_index: 12
+timestamp: 2026-04-15T23:48:09.594
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.07654645293951035
+  rvec: [0.218875, 0.252939, 3.123566]
+  tvec: [237.002213, 107.799681, 835.000326]
+robot:
+  timestamp: 2026-04-15T23:48:09.592
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.341652, -0.173001, 0.489474, 3.110868, 0.167830, 1.881646]
+  tool_pose: [0.321573, -0.135609, 0.735845, 3.110868, 0.167830, 1.881646]
+  target_tcp_pose: [0.305550, -0.173004, 0.490667, 3.110869, 0.167828, 1.881649]
+  joint_positions: [0.286484, 0.680588, 1.945730, -0.275074, 1.404488, -0.030415]
+[end record 12]
+
+[record 13]
+sample_index: 13
+timestamp: 2026-04-15T23:48:21.052
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.0734604001045227
+  rvec: [-0.044196, -0.030492, 3.126749]
+  tvec: [130.535959, -6.239571, 847.611879]
+robot:
+  timestamp: 2026-04-15T23:48:21.049
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.341659, -0.172992, 0.489486, -3.001391, -0.009306, 1.880106]
+  tool_pose: [0.375638, -0.164551, 0.737022, -3.001391, -0.009306, 1.880106]
+  target_tcp_pose: [0.341658, -0.172991, 0.489485, 3.075277, 0.056240, 1.873950]
+  joint_positions: [0.107517, 0.504204, 1.845970, -0.373082, 1.552404, -0.202445]
+[end record 13]
+
+[record 14]
+sample_index: 14
+timestamp: 2026-04-15T23:48:37.424
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.07619870454072952
+  rvec: [-0.045157, -0.022811, 2.940679]
+  tvec: [96.640026, -27.801434, 847.671185]
+robot:
+  timestamp: 2026-04-15T23:48:37.421
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.341663, -0.172993, 0.489487, -2.999049, -0.003769, 1.693854]
+  tool_pose: [0.377024, -0.169559, 0.736950, -2.999049, -0.003769, 1.693854]
+  target_tcp_pose: [0.341659, -0.172992, 0.489485, -3.001394, -0.009302, 1.880109]
+  joint_positions: [0.087515, 0.495706, 1.841596, -0.372340, 1.570071, -0.037126]
+[end record 14]
+
+[record 15]
+sample_index: 15
+timestamp: 2026-04-15T23:48:54.887
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.06222596764564514
+  rvec: [-0.034221, 0.210701, 2.939896]
+  tvec: [113.327413, 71.913752, 867.239014]
+robot:
+  timestamp: 2026-04-15T23:48:54.885
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.341666, -0.172994, 0.489489, -3.024619, 0.150476, 1.699842]
+  tool_pose: [0.365810, -0.132328, 0.734975, -3.024619, 0.150476, 1.699842]
+  target_tcp_pose: [0.341668, -0.172993, 0.489489, -3.051142, -0.060855, 1.691855]
+  joint_positions: [0.245555, 0.558461, 1.875519, -0.393288, 1.436617, 0.133679]
+[end record 15]
+
+[record 16]
+sample_index: 16
+timestamp: 2026-04-15T23:49:01.930
+camera:
+  image_size: 1280 x 1024
+  blob_count: 20
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.07085326313972473
+  rvec: [-0.036517, 0.209361, 2.939968]
+  tvec: [1.494259, 58.325759, 872.741299]
+robot:
+  timestamp: 2026-04-15T23:49:01.927
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.251348, -0.173003, 0.492407, -3.024628, 0.150474, 1.699839]
+  tool_pose: [0.275491, -0.132338, 0.737893, -3.024628, 0.150474, 1.699839]
+  target_tcp_pose: [0.341669, -0.172994, 0.489491, -3.024625, 0.150473, 1.699841]
+  joint_positions: [0.336223, 0.719102, 1.920390, -0.520648, 1.449120, 0.224084]
+[end record 16]
+
+[record 17]
+sample_index: 17
+timestamp: 2026-04-15T23:49:43.856
+camera:
+  image_size: 1280 x 1024
+  blob_count: 22
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.1340995877981186
+  rvec: [0.146736, -0.559249, 2.870006]
+  tvec: [232.362181, 141.471341, 865.216050]
+robot:
+  timestamp: 2026-04-15T23:49:43.854
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.441224, -0.493483, 0.484461, -3.089613, -0.373372, 1.690142]
+  tool_pose: [0.464963, -0.582355, 0.716923, -3.089613, -0.373372, 1.690142]
+  target_tcp_pose: [0.441223, -0.493484, 0.484461, -3.018832, 0.194172, 1.702220]
+  joint_positions: [-0.658757, -0.097793, 1.392950, -0.390345, 1.796668, -0.825355]
+[end record 17]
+
+[record 18]
+sample_index: 18
+timestamp: 2026-04-15T23:49:56.034
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.10785535722970963
+  rvec: [0.146530, -0.559467, 2.870031]
+  tvec: [237.591611, 92.025779, 845.299731]
+robot:
+  timestamp: 2026-04-15T23:49:56.032
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.441231, -0.450234, 0.484721, -3.089616, -0.373368, 1.690144]
+  tool_pose: [0.464970, -0.539105, 0.717182, -3.089616, -0.373368, 1.690144]
+  target_tcp_pose: [0.441223, -0.529098, 0.484240, -3.089614, -0.373371, 1.690141]
+  joint_positions: [-0.611732, -0.042496, 1.453736, -0.374277, 1.810514, -0.779235]
+[end record 18]
+
+[record 19]
+sample_index: 19
+timestamp: 2026-04-15T23:50:09.336
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.06150125339627266
+  rvec: [-0.179385, -0.559810, 2.834280]
+  tvec: [96.604594, 91.967989, 883.627194]
+robot:
+  timestamp: 2026-04-15T23:50:09.333
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.441224, -0.450230, 0.484726, -2.851498, -0.348997, 1.612981]
+  tool_pose: [0.516125, -0.529059, 0.709839, -2.851498, -0.348997, 1.612981]
+  target_tcp_pose: [0.441223, -0.450230, 0.484727, -3.084245, -0.331193, 1.689621]
+  joint_positions: [-0.540226, -0.113906, 1.371848, -0.525752, 1.688179, -0.662023]
+[end record 19]
+
+[record 20]
+sample_index: 20
+timestamp: 2026-04-15T23:51:11.680
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.09481777995824814
+  rvec: [-0.178847, -0.559819, 2.834182]
+  tvec: [102.002166, 105.990482, 845.638593]
+robot:
+  timestamp: 2026-04-15T23:51:11.678
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.440138, -0.450028, 0.452133, -2.851506, -0.348987, 1.612985]
+  tool_pose: [0.515038, -0.528854, 0.677248, -2.851506, -0.348987, 1.612985]
+  target_tcp_pose: [0.441224, -0.450230, 0.484728, -2.851500, -0.348995, 1.612982]
+  joint_positions: [-0.540743, -0.109511, 1.431194, -0.470834, 1.687994, -0.662414]
+[end record 20]
+
+[record 21]
+sample_index: 21
+timestamp: 2026-04-15T23:51:22.744
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.08943446725606918
+  rvec: [-0.439767, -0.651728, 2.755968]
+  tvec: [-16.784908, 70.309923, 850.924998]
+robot:
+  timestamp: 2026-04-15T23:51:22.742
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.440152, -0.450028, 0.452133, -2.640834, -0.381607, 1.534465]
+  tool_pose: [0.557129, -0.536005, 0.655662, -2.640834, -0.381607, 1.534465]
+  target_tcp_pose: [0.440151, -0.450028, 0.452134, -2.852947, -0.381061, 1.612483]
+  joint_positions: [-0.512943, -0.206573, 1.343946, -0.641393, 1.641525, -0.599771]
+[end record 21]
+
+[record 22]
+sample_index: 22
+timestamp: 2026-04-15T23:52:18.197
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.08457328379154205
+  rvec: [-0.258395, 0.605993, 2.615192]
+  tvec: [121.951644, 136.295393, 903.255977]
+robot:
+  timestamp: 2026-04-15T23:52:18.194
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.440183, -0.086518, 0.454303, -2.945288, 0.475317, 1.455192]
+  tool_pose: [0.501562, 0.019316, 0.672321, -2.945288, 0.475317, 1.455192]
+  target_tcp_pose: [0.440183, -0.086518, 0.454301, -2.945282, 0.479782, 1.316932]
+  joint_positions: [0.515403, 0.305876, 1.814151, -0.518099, 1.321293, 0.736041]
+[end record 22]
+
+[record 23]
+sample_index: 23
+timestamp: 2026-04-15T23:52:24.064
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.09739397466182709
+  rvec: [-0.258268, 0.607187, 2.615048]
+  tvec: [156.235763, 132.082421, 906.808327]
+robot:
+  timestamp: 2026-04-15T23:52:24.061
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.468039, -0.086516, 0.453371, -2.945288, 0.475320, 1.455193]
+  tool_pose: [0.529418, 0.019319, 0.671388, -2.945288, 0.475320, 1.455193]
+  target_tcp_pose: [0.440183, -0.086518, 0.454302, -2.945286, 0.475318, 1.455193]
+  joint_positions: [0.489113, 0.259405, 1.784195, -0.495388, 1.309963, 0.711596]
+[end record 23]
+
+[record 24]
+sample_index: 24
+timestamp: 2026-04-15T23:52:34.687
+camera:
+  image_size: 1280 x 1024
+  blob_count: 20
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.05476699024438858
+  rvec: [-0.258175, 0.608047, 2.614813]
+  tvec: [127.088992, 41.203948, 953.162438]
+robot:
+  timestamp: 2026-04-15T23:52:34.684
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.456661, -0.001518, 0.454277, -2.945261, 0.475296, 1.455159]
+  tool_pose: [0.518050, 0.104309, 0.672296, -2.945261, 0.475296, 1.455159]
+  target_tcp_pose: [0.456648, -0.125383, 0.453532, -2.945262, 0.475298, 1.455159]
+  joint_positions: [0.636956, 0.247508, 1.769350, -0.529216, 1.375740, 0.847257]
+[end record 24]
+
+[record 25]
+sample_index: 25
+timestamp: 2026-04-15T23:52:45.149
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.06872400641441345
+  rvec: [-0.257360, 0.609886, 2.614730]
+  tvec: [55.710693, 49.973194, 945.259310]
+robot:
+  timestamp: 2026-04-15T23:52:45.147
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.398574, -0.001526, 0.456169, -2.945263, 0.475298, 1.455158]
+  tool_pose: [0.459962, 0.104301, 0.674188, -2.945263, 0.475298, 1.455158]
+  target_tcp_pose: [0.456661, -0.001520, 0.454278, -2.945264, 0.475297, 1.455158]
+  joint_positions: [0.709280, 0.341311, 1.828810, -0.575172, 1.409123, 0.912258]
+[end record 25]
+
+[record 26]
+sample_index: 26
+timestamp: 2026-04-15T23:53:28.144
+camera:
+  image_size: 1280 x 1024
+  blob_count: 22
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.08896563202142715
+  rvec: [0.116696, 0.079877, 2.653492]
+  tvec: [204.189032, 72.394770, 788.137608]
+robot:
+  timestamp: 2026-04-15T23:53:28.141
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.398559, -0.259541, 0.454644, -3.131538, 0.050240, 1.407223]
+  tool_pose: [0.403083, -0.247564, 0.704316, -3.131538, 0.050240, 1.407223]
+  target_tcp_pose: [0.398583, 0.026070, 0.456351, -3.131534, 0.050240, 1.407220]
+  joint_positions: [-0.096906, 0.431180, 1.884349, -0.135817, 1.522199, 0.066299]
+[end record 26]
+
+[record 27]
+sample_index: 27
+timestamp: 2026-04-15T23:53:57.711
+camera:
+  image_size: 1280 x 1024
+  blob_count: 22
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.07828406989574432
+  rvec: [0.380021, -0.107438, 2.588712]
+  tvec: [-43.337410, 121.478635, 842.240151]
+robot:
+  timestamp: 2026-04-15T23:53:57.708
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.103710, -0.339200, 0.463545, 2.998976, -0.133042, 1.383990]
+  tool_pose: [0.062699, -0.364856, 0.708820, 2.998976, -0.133042, 1.383990]
+  target_tcp_pose: [0.103709, -0.339199, 0.463541, 2.966763, 0.040753, 1.391113]
+  joint_positions: [-0.894819, 0.602992, 1.965441, -0.190512, 1.764901, -0.698453]
+[end record 27]
+
+[record 28]
+sample_index: 28
+timestamp: 2026-04-15T23:54:09.287
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.06976201385259628
+  rvec: [0.393946, -0.163034, 2.787397]
+  tvec: [-47.972949, 77.464651, 837.414416]
+robot:
+  timestamp: 2026-04-15T23:54:09.284
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.103710, -0.339207, 0.463529, 2.998325, -0.139590, 1.588207]
+  tool_pose: [0.068620, -0.374251, 0.708561, 2.998325, -0.139590, 1.588207]
+  target_tcp_pose: [0.103708, -0.339205, 0.463528, 2.998929, -0.131037, 1.322181]
+  joint_positions: [-0.900239, 0.573358, 1.946586, -0.225821, 1.769870, -0.912161]
+[end record 28]
+
+[record 29]
+sample_index: 29
+timestamp: 2026-04-15T23:54:17.850
+camera:
+  image_size: 1280 x 1024
+  blob_count: 22
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.0918056070804596
+  rvec: [0.393084, -0.163708, 2.787601]
+  tvec: [-70.213115, 88.699050, 762.837175]
+robot:
+  timestamp: 2026-04-15T23:54:17.846
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.101667, -0.338823, 0.400694, 2.998328, -0.139586, 1.588207]
+  tool_pose: [0.066578, -0.373866, 0.645727, 2.998328, -0.139586, 1.588207]
+  target_tcp_pose: [0.103708, -0.339205, 0.463528, 2.998326, -0.139587, 1.588207]
+  joint_positions: [-0.904459, 0.590477, 2.059255, -0.131085, 1.769776, -0.916300]
+[end record 29]
+
+[record 30]
+sample_index: 30
+timestamp: 2026-04-15T23:54:26.066
+camera:
+  image_size: 1280 x 1024
+  blob_count: 22
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.08320747315883636
+  rvec: [0.390601, -0.162295, 2.788062]
+  tvec: [37.064643, 92.374941, 730.818988]
+robot:
+  timestamp: 2026-04-15T23:54:26.063
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.192240, -0.338815, 0.397773, 2.998323, -0.139585, 1.588207]
+  tool_pose: [0.157150, -0.373858, 0.642805, 2.998323, -0.139585, 1.588207]
+  target_tcp_pose: [0.101667, -0.338823, 0.400694, 2.998326, -0.139587, 1.588207]
+  joint_positions: [-0.716718, 0.548552, 2.053181, -0.057296, 1.770790, -0.724723]
+[end record 30]
+
+[record 31]
+sample_index: 31
+timestamp: 2026-04-15T23:54:52.740
+camera:
+  image_size: 1280 x 1024
+  blob_count: 22
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.09349831193685532
+  rvec: [0.241836, 0.207460, 2.730183]
+  tvec: [3.636083, 104.830292, 750.887919]
+robot:
+  timestamp: 2026-04-15T23:54:52.738
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.192246, -0.232711, 0.398410, 3.047331, 0.117091, 1.486079]
+  tool_pose: [0.171260, -0.201748, 0.645596, 3.047331, 0.117091, 1.486079]
+  target_tcp_pose: [0.192236, -0.338824, 0.397770, 3.047332, 0.117091, 1.486080]
+  joint_positions: [0.093033, 0.935636, 2.155956, -0.282444, 1.439768, 0.166882]
+[end record 31]
+
+[record 32]
+sample_index: 32
+timestamp: 2026-04-15T23:55:02.375
+camera:
+  image_size: 1280 x 1024
+  blob_count: 24
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.06312329322099686
+  rvec: [0.242887, 0.210768, 2.730104]
+  tvec: [50.585418, 92.985341, 961.011686]
+robot:
+  timestamp: 2026-04-15T23:55:02.373
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.197667, -0.202859, 0.567638, 3.047335, 0.117082, 1.486080]
+  tool_pose: [0.176682, -0.171898, 0.814824, 3.047335, 0.117082, 1.486080]
+  target_tcp_pose: [0.197663, -0.233724, 0.567442, 3.047342, 0.117085, 1.486082]
+  joint_positions: [0.317261, 0.853965, 1.828028, -0.559838, 1.426769, 0.392521]
+[end record 32]
+
+[record 33]
+sample_index: 33
+timestamp: 2026-04-15T23:55:18.926
+camera:
+  image_size: 1280 x 1024
+  blob_count: 22
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.06777999550104141
+  rvec: [0.226610, -0.089435, 2.715897]
+  tvec: [22.621792, 115.441172, 944.433468]
+robot:
+  timestamp: 2026-04-15T23:55:18.923
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.197656, -0.342232, 0.566807, 3.103633, -0.081867, 1.484826]
+  tool_pose: [0.186450, -0.361772, 0.815790, 3.103633, -0.081867, 1.484826]
+  target_tcp_pose: [0.197654, -0.342231, 0.566805, 3.083264, 0.164755, 1.491879]
+  joint_positions: [-0.605483, 0.494492, 1.726691, -0.351257, 1.661418, -0.520244]
+[end record 33]
+
+[record 34]
+sample_index: 34
+timestamp: 2026-04-15T23:55:39.784
+camera:
+  image_size: 1280 x 1024
+  blob_count: 22
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.07724697142839432
+  rvec: [0.221627, -0.294590, 2.687834]
+  tvec: [46.717034, 94.615010, 943.066244]
+robot:
+  timestamp: 2026-04-15T23:55:39.782
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.230139, -0.412873, 0.565337, 3.139779, -0.226397, 1.476378]
+  tool_pose: [0.224397, -0.468697, 0.808957, 3.139779, -0.226397, 1.476378]
+  target_tcp_pose: [0.230138, -0.412871, 0.565336, 3.123572, -0.049379, 1.484277]
+  joint_positions: [-0.767913, 0.278626, 1.595211, -0.400689, 1.749089, -0.688349]
+[end record 34]
+
+[record 35]
+sample_index: 35
+timestamp: 2026-04-15T23:55:53.384
+camera:
+  image_size: 1280 x 1024
+  blob_count: 23
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.08130915462970734
+  rvec: [0.239418, -0.204342, 2.286369]
+  tvec: [89.500720, 109.599115, 940.104389]
+robot:
+  timestamp: 2026-04-15T23:55:53.382
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.230138, -0.412872, 0.565337, 3.138251, -0.213338, 1.067337]
+  tool_pose: [0.203870, -0.458832, 0.809668, 3.138251, -0.213338, 1.067337]
+  target_tcp_pose: [0.230139, -0.412871, 0.565337, 3.139779, -0.226397, 1.476380]
+  joint_positions: [-0.790068, 0.323311, 1.637864, -0.319406, 1.777127, -0.294755]
+[end record 35]
+
+[record 36]
+sample_index: 36
+timestamp: 2026-04-15T23:55:57.988
+camera:
+  image_size: 1280 x 1024
+  blob_count: 23
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.08937638252973557
+  rvec: [0.239692, -0.204562, 2.286312]
+  tvec: [83.252116, 119.424142, 898.345724]
+robot:
+  timestamp: 2026-04-15T23:55:57.986
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.228999, -0.412660, 0.530989, 3.138251, -0.213331, 1.067337]
+  tool_pose: [0.202731, -0.458618, 0.775321, 3.138251, -0.213331, 1.067337]
+  target_tcp_pose: [0.230139, -0.412872, 0.565338, 3.138250, -0.213338, 1.067338]
+  joint_positions: [-0.791499, 0.336410, 1.705009, -0.265635, 1.777048, -0.296124]
+[end record 36]
+
+[record 37]
+sample_index: 37
+timestamp: 2026-04-15T23:56:21.213
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.07046324014663696
+  rvec: [0.166417, 0.013896, 2.310011]
+  tvec: [146.336204, 168.769513, 1009.693147]
+robot:
+  timestamp: 2026-04-15T23:56:21.210
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.282378, -0.377407, 0.630649, 3.120650, -0.033199, 1.069268]
+  tool_pose: [0.273799, -0.382165, 0.880457, 3.120650, -0.033199, 1.069268]
+  target_tcp_pose: [0.282373, -0.413272, 0.630428, 3.120648, -0.033200, 1.069264]
+  joint_positions: [-0.514611, 0.367710, 1.550168, -0.372726, 1.605119, -0.014159]
+[end record 37]
+
+[record 38]
+sample_index: 38
+timestamp: 2026-04-15T23:56:31.499
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.08319339901208878
+  rvec: [0.181374, -0.019651, 2.543287]
+  tvec: [135.916917, 171.380174, 1011.251264]
+robot:
+  timestamp: 2026-04-15T23:56:31.497
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.282379, -0.377409, 0.630653, 3.122145, -0.040634, 1.304420]
+  tool_pose: [0.275016, -0.385925, 0.880399, 3.122145, -0.040634, 1.304420]
+  target_tcp_pose: [0.282378, -0.377408, 0.630650, 3.120649, -0.033199, 1.069266]
+  joint_positions: [-0.523725, 0.358318, 1.542615, -0.382946, 1.615889, -0.258598]
+[end record 38]
+
+[record 39]
+sample_index: 39
+timestamp: 2026-04-15T23:56:37.113
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.07644768804311752
+  rvec: [0.259458, -0.016297, 2.537911]
+  tvec: [180.777891, 159.194931, 1002.064192]
+robot:
+  timestamp: 2026-04-15T23:56:37.110
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.282381, -0.377409, 0.630651, 3.065057, -0.056114, 1.306831]
+  tool_pose: [0.260280, -0.385917, 0.879527, 3.065057, -0.056114, 1.306831]
+  target_tcp_pose: [0.282379, -0.377408, 0.630651, 3.122144, -0.040634, 1.304420]
+  joint_positions: [-0.549765, 0.380791, 1.566959, -0.331819, 1.646982, -0.283407]
+[end record 39]
+
+[record 40]
+sample_index: 40
+timestamp: 2026-04-15T23:56:59.687
+camera:
+  image_size: 1280 x 1024
+  blob_count: 20
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.08049160987138748
+  rvec: [-0.293997, 0.160121, -3.028655]
+  tvec: [151.059633, 152.677181, 1008.319154]
+robot:
+  timestamp: 2026-04-15T23:56:59.685
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.282385, -0.377415, 0.630649, 3.059260, -0.077214, 1.998119]
+  tool_pose: [0.271639, -0.403427, 0.879060, 3.059260, -0.077214, 1.998119]
+  target_tcp_pose: [0.282382, -0.377414, 0.630646, 3.064733, -0.053437, 1.224046]
+  joint_positions: [-0.579163, 0.328415, 1.522548, -0.402828, 1.682469, -1.006661]
+[end record 40]
+
+[record 41]
+sample_index: 41
+timestamp: 2026-04-15T23:57:16.981
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.05872606113553047
+  rvec: [-0.219330, 0.230831, -2.386406]
+  tvec: [132.149197, 130.267931, 1011.600967]
+robot:
+  timestamp: 2026-04-15T23:57:16.978
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.282388, -0.377417, 0.630646, 3.042704, -0.089374, 2.644770]
+  tool_pose: [0.290144, -0.409698, 0.878432, 3.042704, -0.089374, 2.644770]
+  target_tcp_pose: [0.282384, -0.377415, 0.630644, 3.059267, -0.077216, 1.998118]
+  joint_positions: [-0.564166, 0.288343, 1.484635, -0.475349, 1.664214, -1.640326]
+[end record 41]
+
+[record 42]
+sample_index: 42
+timestamp: 2026-04-15T23:57:26.794
+camera:
+  image_size: 1280 x 1024
+  blob_count: 21
+  grid_ok: True
+  matched_pattern: 4x5
+  detect_type: asymmetric
+  model_type: asymmetric
+  solve_ok: True
+  reproj_rmse_px: 0.05605030804872513
+  rvec: [-0.358699, 0.114882, -2.364645]
+  tvec: [184.646405, 230.703683, 997.817945]
+robot:
+  timestamp: 2026-04-15T23:57:26.792
+  robot_model: aubo i10h
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.282386, -0.377419, 0.630658, 2.974895, 0.035986, 2.645711]
+  tool_pose: [0.254847, -0.409684, 0.877033, 2.974895, 0.035986, 2.645711]
+  target_tcp_pose: [0.282387, -0.377420, 0.630656, 3.058836, -0.118883, 2.643272]
+  joint_positions: [-0.627150, 0.339854, 1.541299, -0.360891, 1.741645, -1.706356]
+[end record 42]

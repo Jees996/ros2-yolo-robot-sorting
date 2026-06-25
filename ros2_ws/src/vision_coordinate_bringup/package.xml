@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>vision_coordinate_bringup</name>
+  <version>0.0.0</version>
+  <description>Launch files for the YOLO coordinate publisher.</description>
+  <maintainer email="leexian7137@outlook.com">lee</maintainer>
+  <license>TODO: License declaration</license>
+
+  <exec_depend>launch</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <exec_depend>yolo_coordinate_publisher</exec_depend>
+  <exec_depend>vision_coordinate_transformer</exec_depend>
+  <exec_depend>sorting_executor</exec_depend>
+  <exec_depend>sorting_decision</exec_depend>
+  <exec_depend>arm_executor</exec_depend>
+  <exec_depend>gripper_controller</exec_depend>
+  <exec_depend>vision_interfaces</exec_depend>
+  <exec_depend>sorting_interfaces</exec_depend>
+  <exec_depend>aubo_description</exec_depend>
+  <exec_depend>aubo_ros2_driver</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+  <exec_depend>tf2_ros</exec_depend>
+
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

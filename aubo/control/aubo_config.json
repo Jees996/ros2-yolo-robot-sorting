@@ -1,0 +1,67 @@
+{
+  "robot": {
+    "model": "aubo_i10H",
+    "ip": "192.168.31.200",
+    "rpc_port": 30004,
+    "rtde_port": 30010,
+    "username": "aubo",
+    "password": "123456"
+  },
+  "paths": {
+    "output_dir": "output"
+  },
+  "runtime": {
+    "log_level": "INFO"
+  },
+  "io_signals": {
+    "standard_dout": {
+      "2": "end_effector_UNLOCK",
+      "3": "end_effector_LOCK",
+      "4": "soft_gripper_open",
+      "5": "soft_gripper_close"
+    }
+  },
+  "gripper": {
+    "enabled": true,
+    "backend": "aubo_sdk_io",
+    "io_domain": "standard",
+    "control_mode": "hold",
+    "active_high": true,
+    "default_pulse_sec": 0.2,
+    "default_action_delay_sec": 0.3,
+    "place_open_to_off_delay_sec": 0.0,
+    "startup_force_all_off": true,
+    "failure_force_all_off": true,
+    "actions": {
+      "open": {
+        "pin": 4,
+        "action_delay_sec": 0.05
+      },
+      "close": {
+        "pin": 5,
+        "action_delay_sec": 0.3
+      },
+      "lock": {
+        "pin": 3,
+        "action_delay_sec": 0.3
+      },
+      "release": {
+        "pin": 2,
+        "action_delay_sec": 0.3
+      }
+    }
+  },
+  "motion": {
+    "collision_level": 6,
+    "collision_stop_type": 1,
+    "speed_fraction": 0.2,
+    "tcp_offset_mode": "preserve",
+    "tcp_offset": [0, 0, 0, 0, 0, 0],
+    "step_mm": 5,
+    "max_offset_mm": 40,
+    "move_line_speed": 0.2,
+    "move_line_acc": 0.1,
+    "wait_timeout_sec": 60,
+    "dry_run": false
+  }
+}

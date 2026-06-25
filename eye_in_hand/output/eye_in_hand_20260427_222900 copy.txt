@@ -1,0 +1,76 @@
+========================================================================
+session_started_at: 20260427_222900
+record_count: 3
+========================================================================
+
+[record 1]
+sample_index: 1
+timestamp: 2026-04-27T22:29:00.923
+camera:
+  image_size: 1280 x 1024
+  blob_count: 1
+  grid_ok: False
+  matched_pattern: none
+  detect_type: None
+  model_type: None
+  solve_ok: False
+  reproj_rmse_px: None
+  error_msg: findCirclesGrid failed
+robot:
+  timestamp: 2026-04-27T22:29:00.921
+  robot_model: aubo_i10H
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.475239, -0.047834, 0.044177, -3.123540, 0.013549, -3.141347]
+  tool_pose: [0.471851, -0.043322, 0.294113, -3.123540, 0.013549, -3.141347]
+  target_tcp_pose: [0.475240, -0.047830, 0.044178, -3.123542, 0.013552, -3.141346]
+  joint_positions: [0.352899, 0.206539, 2.479036, 0.703331, 1.549904, -1.218017]
+[end record 1]
+
+[record 2]
+sample_index: 2
+timestamp: 2026-04-27T22:29:31.003
+camera:
+  image_size: 1280 x 1024
+  blob_count: 2
+  grid_ok: False
+  matched_pattern: none
+  detect_type: None
+  model_type: None
+  solve_ok: False
+  reproj_rmse_px: None
+  error_msg: findCirclesGrid failed
+robot:
+  timestamp: 2026-04-27T22:29:31.002
+  robot_model: aubo_i10H
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.481203, -0.048937, 0.221998, -3.123520, 0.013578, -3.141335]
+  tool_pose: [0.477808, -0.044420, 0.471934, -3.123520, 0.013578, -3.141335]
+  target_tcp_pose: [0.480628, -0.048832, 0.205814, -3.123519, 0.013577, -3.141332]
+  joint_positions: [0.346237, 0.381926, 2.251403, 0.300487, 1.550054, -1.225199]
+[end record 2]
+
+[record 3]
+sample_index: 3
+timestamp: 2026-04-27T22:30:20.234
+camera:
+  image_size: 1280 x 1024
+  blob_count: 4
+  grid_ok: False
+  matched_pattern: none
+  detect_type: None
+  model_type: None
+  solve_ok: False
+  reproj_rmse_px: None
+  error_msg: findCirclesGrid failed
+robot:
+  timestamp: 2026-04-27T22:30:20.232
+  robot_model: aubo_i10H
+  robot_ip: 192.168.31.200
+  robot_name: rob1
+  tcp_pose: [0.370733, -0.838826, 0.672598, -3.123521, 0.013579, -3.141331]
+  tool_pose: [0.367338, -0.834309, 0.922535, -3.123521, 0.013579, -3.141331]
+  target_tcp_pose: [0.357547, -0.838827, 0.673073, -3.123523, 0.013577, -3.141330]
+  joint_positions: [-0.933094, -0.400492, 0.690265, -0.462285, 1.572539, -2.505738]
+[end record 3]

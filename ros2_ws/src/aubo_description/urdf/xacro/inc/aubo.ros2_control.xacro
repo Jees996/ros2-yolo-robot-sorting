@@ -1,0 +1,103 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:macro name="aubo_ros2_control" params="name prefix use_fake_hardware:=false robot_ip rpc_port:=30004 rtde_port:=30010 username:=aubo password:=123456 aubo_type:=None">
+    <xacro:property name="is_i10h" value="${aubo_type == 'aubo_i10H'}"/>
+    <xacro:property name="forearm_min" value="${-2*pi if is_i10h else -2.41}"/>
+    <xacro:property name="forearm_max" value="${2*pi if is_i10h else 2.41}"/>
+    <xacro:property name="wrist1_min" value="${-2*pi if is_i10h else -2.66}"/>
+    <xacro:property name="wrist1_max" value="${2*pi if is_i10h else 2.66}"/>
+    <xacro:property name="wrist3_min" value="${-2*pi if is_i10h else -2.23}"/>
+    <xacro:property name="wrist3_max" value="${2*pi if is_i10h else 2.23}"/>
+    <ros2_control name="${name}" type="system">
+      <hardware>
+        <!-- ros2_control simulation -->
+        <!-- xacro:if value="${use_fake_hardware}">
+          <plugin>fake_components/GenericSystem</plugin>
+          <param name="fake_sensor_commands">false</param>
+          <param name="state_following_offset">0.0</param>
+        </xacro:if -->
+        <!-- physical hardware or RobotStudio simulation -->
+        <!-- xacro:unless value="${use_fake_hardware}" -->
+          <plugin>aubo_driver/AuboHardwareInterface</plugin>
+          <param name="robot_ip">${robot_ip}</param>
+          <param name="rpc_port">${rpc_port}</param>
+          <param name="rtde_port">${rtde_port}</param>
+          <param name="username">${username}</param>
+          <param name="password">${password}</param>
+          <!-- The following parameter is used for non-MultiMove only -->
+          <!-- The following parameters are used for the MultiMove example only -->
+          <!-- <param name="rob1egm_port">6511</param> -->
+          <!-- <param name="extaxegm_port">6512</param> -->
+        <!-- /xacro:unless -->
+      </hardware>
+      <joint name="shoulder_joint">
+        <command_interface name="position">
+          <param name="min">{-2*pi}</param>
+          <param name="max">{2*pi}</param>
+        </command_interface>
+        <command_interface name="velocity"/>
+        <state_interface name="position">
+          <param name="initial_value">0.0</param>
+        </state_interface>
+        <state_interface name="velocity"/>
+      </joint>
+      <joint name="upperArm_joint">
+        <command_interface name="position">
+          <param name="min">{-2*pi}</param>
+          <param name="max">{2*pi}</param>
+        </command_interface>
+        <command_interface name="velocity"/>
+        <state_interface name="position">
+          <param name="initial_value">0.0</param>
+        </state_interface>
+        <state_interface name="velocity"/>
+      </joint>
+      <joint name="foreArm_joint">
+        <command_interface name="position">
+          <param name="min">${forearm_min}</param>
+          <param name="max">${forearm_max}</param>
+        </command_interface>
+        <command_interface name="velocity"/>
+        <state_interface name="position">
+          <param name="initial_value">0.0</param>
+        </state_interface>
+        <state_interface name="velocity"/>
+      </joint>
+      <joint name="wrist1_joint">
+        <command_interface name="position">
+          <param name="min">${wrist1_min}</param>
+          <param name="max">${wrist1_max}</param>
+        </command_interface>
+        <command_interface name="velocity"/>
+        <state_interface name="position">
+          <param name="initial_value">0.0</param>
+        </state_interface>
+        <state_interface name="velocity"/>
+      </joint>
+      <joint name="wrist2_joint">
+        <command_interface name="position">
+          <param name="min">{-2*pi}</param>
+          <param name="max">{2*pi}</param>
+        </command_interface>
+        <command_interface name="velocity"/>
+        <state_interface name="position">
+          <param name="initial_value">0.0</param>
+        </state_interface>
+        <state_interface name="velocity"/>
+      </joint>
+      <joint name="wrist3_joint">
+        <command_interface name="position">
+          <param name="min">${wrist3_min}</param>
+          <param name="max">${wrist3_max}</param>
+        </command_interface>
+        <command_interface name="velocity"/>
+        <state_interface name="position">
+          <param name="initial_value">0.0</param>
+        </state_interface>
+        <state_interface name="velocity"/>
+      </joint>
+    </ros2_control>
+  </xacro:macro>
+
+</robot>

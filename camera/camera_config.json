@@ -1,0 +1,124 @@
+{
+  "camera": {
+    "ip": "192.168.31.203",
+    "model": "Mech-Eye NANO"
+  },
+  "capture": {
+    "enable_2d": true,
+    "enable_depth": true,
+    "enable_point_cloud": true,
+    "enable_textured_point_cloud": false,
+    "exposure_2d_mode": "Timed",
+    "exposure_2d_ms": 80.0,
+    "gain_2d": 1.0,
+    "exposure_3d_sequence_ms": [
+      5.0
+    ],
+    "frame_rate_limit_fps": 15
+  },
+  "runtime": {
+    "log_level": "INFO"
+  },
+  "paths": {
+    "output_dir": "camera/output"
+  },
+  "intrinsics": {
+    "fx": 1806.4839607274505,
+    "fy": 1806.6177011514205,
+    "cx": 636.1792667233359,
+    "cy": 498.8222718396936,
+    "camera_matrix": [
+      [
+        1806.4839607274505,
+        0.0,
+        636.1792667233359
+      ],
+      [
+        0.0,
+        1806.6177011514205,
+        498.8222718396936
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "distortion": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "sections": {
+      "texture": {
+        "fx": 1806.4839607274505,
+        "fy": 1806.6177011514205,
+        "cx": 636.1792667233359,
+        "cy": 498.8222718396936,
+        "camera_matrix": [
+          [
+            1806.4839607274505,
+            0.0,
+            636.1792667233359
+          ],
+          [
+            0.0,
+            1806.6177011514205,
+            498.8222718396936
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "distortion": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "depth": {
+        "fx": 1806.4839607274505,
+        "fy": 1806.6177011514205,
+        "cx": 636.1792667233359,
+        "cy": 498.8222718396936,
+        "camera_matrix": [
+          [
+            1806.4839607274505,
+            0.0,
+            636.1792667233359
+          ],
+          [
+            0.0,
+            1806.6177011514205,
+            498.8222718396936
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "distortion": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "raw": {
+      "thisown": true
+    },
+    "source_api": "camera.get_camera_intrinsics(CameraIntrinsics)",
+    "timestamp": "2026-04-14T17:20:19",
+    "camera_ip": "192.168.31.203",
+    "camera_model": "Mech-Eye NANO"
+  }
+}

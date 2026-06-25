@@ -1,0 +1,20 @@
+gripper:
+  backend: aubo_sdk_io
+  io_domain: standard
+  active_high: true
+
+  open_pin: 4
+  close_pin: 5
+  lock_pin: 3
+  release_pin: 2
+
+  control_mode: hold
+  auto_off_sec: 0.0
+
+  startup_force_all_off: true
+  shutdown_force_all_off: true
+  failure_force_all_off: true
+  shutdown_force_all_off_retry_count: 3
+  shutdown_force_all_off_retry_interval_sec: 0.15
+  shutdown_settle_sec: 0.5
+  verify_outputs_after_shutdown: true

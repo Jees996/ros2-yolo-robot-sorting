@@ -1,0 +1,24 @@
+=============== 离线标定板位姿解算结果 ===============
+time: 2026-04-17T14:22:48.742119
+pattern_type: asymmetric
+board_size: 5x4
+spacing_mm: 40.0
+camera_config: /home/lee/Desktop/Workspace/ros-yolo-sorting-system/camera/camera_config.json
+board_config: /home/lee/Desktop/Workspace/ros-yolo-sorting-system/camera/board_detect_config.json
+images: 1
+output: png + txt only (no json/log)
+==================================================
+
+[image] /home/lee/Desktop/Workspace/ros-yolo-sorting-system/camera/image/image_2d_20260417_142153.png
+blob_count: 28
+matched_pattern: 4x5
+detect_type: asymmetric
+model_type: asymmetric
+grid_ok: True
+solve_ok: True
+reproj_rmse_px: 11.0502
+rvec: [-0.3653769205345384, 1.1699423235342052, -2.10638385247685]
+tvec_mm: [-54.51367128632131, 60.38136385425503, 699.2620485826934]
+vis_png: /home/lee/Desktop/Workspace/ros-yolo-sorting-system/camera/output/offline_image_2d_20260417_142153_20260417_142248.png
+
+summary_ok: 1/1

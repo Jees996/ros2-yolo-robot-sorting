@@ -1,0 +1,63 @@
+target:
+  class_name: "brake"
+  min_confidence: 0.70
+
+runtime:
+  auto_start: false
+  auto_mode: "loop"     # once | loop
+
+stability:
+  enabled: true
+  sample_count: 2
+  max_delta_m: 0.015
+  wait_timeout_sec: 6.0
+
+motion:
+  pick_approach_height: 0.10
+  pick_down_offset: 0.00
+  lift_height: 0.12
+  service_timeout_sec: 120.0
+  grip_delay_sec: 0.5
+  release_delay_sec: 2.0
+
+pick_area:
+  enabled: false
+  x_min: 0.0
+  x_max: 0.0
+  y_min: 0.0
+  y_max: 0.0
+  z_min: 0.0
+  z_max: 0.0
+
+pick_rpy:
+  rx: -3.123521
+  ry: 0.013579
+  rz: -3.141331
+
+observe_pose:
+  x: 0.370733
+  y: -0.838826
+  z: 0.672598
+  rx: -3.123521
+  ry: 0.013579
+  rz: -3.141331
+
+place_safe_pose:
+  x: 0.481203
+  y: -0.048937
+  z: 0.221998
+  rx: -3.123520
+  ry: 0.013578
+  rz: -3.141335
+
+place_down_pose:
+  x: 0.475239
+  y: -0.047834
+  z: 0.052000
+  rx: -3.123540
+  ry: 0.013549
+  rz: -3.141347
+
+place_area:
+  enabled: false
+  width_m: 0.23

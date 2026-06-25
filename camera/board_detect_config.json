@@ -1,0 +1,30 @@
+{
+  "camera_config": "camera_config.json",
+  "board": {
+    "pattern_type": "asymmetric",
+    "rows": 5,
+    "cols": 4,
+    "spacing_mm": 20.0,
+    "row_spacing_mm": 20.0,
+    "col_spacing_mm": 40.0,
+    "total_points": 20
+  },
+  "detection": {
+    "blob_detector_params": {
+      "minThreshold": 20.0,
+      "maxThreshold": 220.0,
+      "minArea": 80,
+      "maxArea": 20000,
+      "minCircularity": 0.7,
+      "minConvexity": 0.7,
+      "minInertiaRatio": 0.2
+    },
+    "circle_grid_blur": 7
+  },
+  "runtime": {
+    "log_level": "INFO"
+  },
+  "paths": {
+    "output_dir": "camera/output"
+  }
+}

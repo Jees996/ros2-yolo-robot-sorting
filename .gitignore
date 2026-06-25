@@ -1,0 +1,196 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTorch/Deep Learning (允许上传模型文件)
+# *.pt
+# *.pth
+# *.ckpt
+# *.onnx
+# *.engine
+# *.weights
+
+# ultralytics-main - 只保留Code和训练模型
+ultralytics-main/*
+!ultralytics-main/Code/
+!ultralytics-main/runs/
+ultralytics-main/runs/*
+!ultralytics-main/runs/segment/
+ultralytics-main/runs/segment/*
+!ultralytics-main/runs/segment/runs/
+
+# 不同步的文件夹
+Dataset/
+YOLO_model/
+datasets/
+ultralytics-main/datasets/
+ultralytics-main/yolo/  # conda环境
+ultralytics-main/model/  # 不需要的模型
+
+# Logs and Results
+*.log
+results.csv
+args.yaml
+events.out.tfevents.*
+
+# Coverage and Testing
+.coverage
+htmlcov/
+.pytest_cache/
+.tox/
+
+# Environment variables
+.env
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.bak_*
+.cache/
+.mypy_cache/
+.ruff_cache/
+.nox/
+
+# ROS2 / colcon build artifacts
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+ros2_ws/src/build/
+ros2_ws/src/install/
+ros2_ws/src/log/
+ros2_ws/**/build/
+ros2_ws/**/install/
+ros2_ws/**/log/
+ros2_ws/**/colcon_command_prefix*
+ros2_ws/**/.colcon/
+
+# ROS2 generated cache/artifacts inside workspace
+ros2_ws/**/.pytest_cache/
+ros2_ws/**/.mypy_cache/
+ros2_ws/**/.ruff_cache/
+ros2_ws/**/__pycache__/
+ros2_ws/**/.coverage
+ros2_ws/**/htmlcov/
+ros2_ws/**/*.py[cod]
+ros2_ws/**/.cache/
+
+# ROS2 / CMake intermediate files generated inside packages
+ros2_ws/**/CMakeFiles/
+ros2_ws/**/CMakeCache.txt
+ros2_ws/**/cmake_install.cmake
+ros2_ws/**/install_manifest.txt
+ros2_ws/**/compile_commands.json
+ros2_ws/**/CTestTestfile.cmake
+ros2_ws/**/Testing/
+ros2_ws/**/Makefile
+
+# ROS2 package generated metadata (keep source, ignore generated package metadata)
+ros2_ws/src/**/*.egg-info/
+ros2_ws/src/**/build/
+ros2_ws/src/**/dist/
+ros2_ws/src/**/output/
+
+# AUBO examples: sync source files, ignore generated/runtime artifacts
+aubo/**/__pycache__/
+aubo/**/*.py[cod]
+aubo/**/*.so
+aubo/**/*.dll
+aubo/**/*.dylib
+aubo/**/build/
+aubo/**/cmake-build-*/
+aubo/**/CMakeFiles/
+aubo/**/CMakeCache.txt
+aubo/**/Makefile
+aubo/**/compile_commands.json
+aubo/**/*.o
+aubo/**/*.a
+aubo/**/*.out
+aubo/**/*.log
+aubo/**/*.csv
+aubo/**/*.db
+aubo/**/*.sqlite*
+aubo/**/*.bag
+aubo/**/*.pcap
+
+# Keep package-local VS Code configs (still ignore other .vscode/)
+!aubo/aubo_description/.vscode/
+!aubo/aubo_description/.vscode/**
+
+# VS Code cache files (avoid committing browse database)
+aubo/**/.vscode/browse.vc.db*
+
+# Project-local tool metadata
+.codex/
+
+# AUBO description meshes: only keep assets required by aubo_i10H
+ros2_ws/src/aubo_description/meshes/*
+
+# Keep the aubo_i10H mesh directory itself (contains symlinks used by the URDF)
+!ros2_ws/src/aubo_description/meshes/aubo_i10H/
+!ros2_ws/src/aubo_description/meshes/aubo_i10H/collision
+!ros2_ws/src/aubo_description/meshes/aubo_i10H/visual/
+ros2_ws/src/aubo_description/meshes/aubo_i10H/visual/*.3ds
+!ros2_ws/src/aubo_description/meshes/aubo_i10H/visual/*.DAE
+
+# Keep symlink targets used by aubo_i10H:
+# - collision -> ../aubo_i10/collision
+# - visual/link0-5.DAE -> ../../aubo_i10/visual/
+# - visual/link6.DAE -> ../../aubo_i3H/visual/
+!ros2_ws/src/aubo_description/meshes/aubo_i10/
+!ros2_ws/src/aubo_description/meshes/aubo_i10/collision/
+!ros2_ws/src/aubo_description/meshes/aubo_i10/collision/*.STL
+!ros2_ws/src/aubo_description/meshes/aubo_i10/visual/
+ros2_ws/src/aubo_description/meshes/aubo_i10/visual/*
+!ros2_ws/src/aubo_description/meshes/aubo_i10/visual/link0.DAE
+!ros2_ws/src/aubo_description/meshes/aubo_i10/visual/link1.DAE
+!ros2_ws/src/aubo_description/meshes/aubo_i10/visual/link2.DAE
+!ros2_ws/src/aubo_description/meshes/aubo_i10/visual/link3.DAE
+!ros2_ws/src/aubo_description/meshes/aubo_i10/visual/link4.DAE
+!ros2_ws/src/aubo_description/meshes/aubo_i10/visual/link5.DAE
+
+!ros2_ws/src/aubo_description/meshes/aubo_i3H/
+ros2_ws/src/aubo_description/meshes/aubo_i3H/*
+!ros2_ws/src/aubo_description/meshes/aubo_i3H/visual/
+ros2_ws/src/aubo_description/meshes/aubo_i3H/visual/*
+!ros2_ws/src/aubo_description/meshes/aubo_i3H/visual/link6.DAE
